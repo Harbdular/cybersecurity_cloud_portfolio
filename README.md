@@ -1,4 +1,4 @@
-# Hi, I'm AJENIFUJA ABDULLAHI OLUSEGUN 👋
+# Hi, I'm AJENIFUJA ABDULLAHI OLUSEGUN
 
 ### Aspiring Cybersecurity & Cloud Engineer
 
